@@ -1,0 +1,4 @@
+device,batch_size,p50_ms,p95_ms,throughput_tok_s,total_time_s,tokens_generated,gpu_util_avg,gpu_util_p95,gpu_mem_peak_MB,delta_cuda_mem_MB
+cpu,1,23.04584998,26.25122498,42.64288399,4.6901143,200,,,,
+cpu,2,28.21615,30.55384502,70.54007136,5.6705358,400,,,,
+cpu,4,31.95915,34.56570499,124.566109,6.4222926,800,,,,
